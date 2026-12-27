@@ -1,0 +1,14 @@
+.git
+.vercel
+node_modules
+**/node_modules
+.next
+**/.next
+dist
+.env*
+**/.env*
+/app
+/genie
+/tsconfig.json
+/postcss.config.mjs
+

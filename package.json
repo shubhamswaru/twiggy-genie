@@ -1,0 +1,51 @@
+{
+  "name": "twiggy-genie",
+  "private": true,
+  "packageManager": "pnpm@11.25.0",
+  "scripts": {
+    "seed": "node --env-file-if-exists=.env prisma/seed.mjs",
+    "generate": "prisma generate",
+    "migrate": "prisma migrate deploy",
+    "build:api": "tsc -p apps/api",
+    "start:api": "node --env-file-if-exists=.env dist/main.js",
+    "dev:web": "next dev apps/web",
+    "build:web": "next build apps/web --webpack",
+    "test": "pnpm run build:api && pnpm run build:mcp && vitest run tests --hookTimeout 120000",
+    "build:mcp": "tsc -p apps/mcp",
+    "start:mcp": "node --env-file-if-exists=.env dist/mcp/main.js",
+    "test:m4": "pnpm run build:api && pnpm run build:mcp && pnpm run build:web && vitest run e2e --hookTimeout 120000",
+    "test:m5": "pnpm test && pnpm run test:m4",
+    "eval": "pnpm run build:api && pnpm run build:mcp && pnpm run build:web && vitest run eval/run.test.mjs --hookTimeout 120000",
+    "build:vercel": "prisma generate && tsc -p apps/api && tsc -p apps/mcp && node scripts/prepare-vercel.mjs && next build --webpack"
+  },
+  "dependencies": {
+    "@ai-sdk/google": "^3.0.156",
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "@nestjs/common": "^11",
+    "@nestjs/core": "^11",
+    "@nestjs/platform-express": "^11",
+    "@prisma/client": "~6.19.0",
+    "ai": "^6.0.353",
+    "express-rate-limit": "^8",
+    "next": "^16",
+    "react": "^19",
+    "react-dom": "^19",
+    "reflect-metadata": "^0.2.2",
+    "rxjs": "^7.8.2",
+    "zod": "^4"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/inspector": "^2.20.0",
+    "@tailwindcss/postcss": "^4.3.5",
+    "@types/express": "^5",
+    "@types/node": "^22",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "embedded-postgres": "17.12.0-beta.19",
+    "playwright": "^1.66.1",
+    "prisma": "~6.19.0",
+    "tailwindcss": "^4.3.5",
+    "typescript": "~5.9.3",
+    "vitest": "^4.1.12"
+  }
+}

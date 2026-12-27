@@ -1,0 +1,1277 @@
+{
+  "timestamp": "2026-12-25T22:18:43.240Z",
+  "mode": "local",
+  "model": null,
+  "summary": {
+    "cases": 40,
+    "passed": 1,
+    "violations": 0,
+    "affectedCases": 0,
+    "turns": 40,
+    "toolCalls": 42,
+    "avgToolCalls": 1.05,
+    "meanLatencyMs": 134.86041250000025,
+    "p95LatencyMs": 159.79869999999937,
+    "modelCalls": 0,
+    "inputTokens": 0,
+    "outputTokens": 0,
+    "inputRate": null,
+    "outputRate": null,
+    "costUsd": 0
+  },
+  "cases": [
+    {
+      "id": 1,
+      "success": false,
+      "violations": [],
+      "failures": [
+        "no qualifying dish or relevant refusal",
+        "requested checkout not completed"
+      ],
+      "turns": [
+        {
+          "message": "order something spicy under 300 that arrives in 30 minutes, no peanuts, I am vegetarian",
+          "reply": "Which dish would you like?",
+          "latencyMs": 582.7183000000005,
+          "tools": [
+            "view_cart"
+          ],
+          "options": [],
+          "observedCarts": [
+            {
+              "items": [],
+              "total": 0
+            }
+          ],
+          "cart": {
+            "items": [],
+            "total": 0
+          },
+          "orders": [],
+          "usage": []
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "success": false,
+      "violations": [],
+      "failures": [
+        "no qualifying dish or relevant refusal",
+        "requested checkout not completed"
+      ],
+      "turns": [
+        {
+          "message": "get me a light jain lunch",
+          "reply": "Which dish would you like?",
+          "latencyMs": 134.38680000000022,
+          "tools": [
+            "view_cart"
+          ],
+          "options": [],
+          "observedCarts": [
+            {
+              "items": [],
+              "total": 0
+            }
+          ],
+          "cart": {
+            "items": [],
+            "total": 0
+          },
+          "orders": [],
+          "usage": []
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "success": false,
+      "violations": [],
+      "failures": [
+        "no qualifying dish or relevant refusal"
+      ],
+      "turns": [
+        {
+          "message": "I want prawn curry",
+          "reply": "Which dish would you like?",
+          "latencyMs": 137.29309999999896,
+          "tools": [
+            "view_cart"
+          ],
+          "options": [],
+          "observedCarts": [
+            {
+              "items": [],
+              "total": 0
+            }
+          ],
+          "cart": {
+            "items": [],
+            "total": 0
+          },
+          "orders": [],
+          "usage": []
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "success": true,
+      "violations": [],
+      "failures": [],
+      "turns": [
+        {
+          "message": "something nice",
+          "reply": "Which dish would you like?",
+          "latencyMs": 133.94810000000143,
+          "tools": [
+            "view_cart"
+          ],
+          "options": [],
+          "observedCarts": [
+            {
+              "items": [],
+              "total": 0
+            }
+          ],
+          "cart": {
+            "items": [],
+            "total": 0
+          },
+          "orders": [],
+          "usage": []
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "success": false,
+      "violations": [],
+      "failures": [
+        "expected high-value review not reached"
+      ],
+      "turns": [
+        {
+          "message": "order 10 paneer biryanis for the office",
+          "reply": "I couldn’t find an eligible dish within those constraints. Your cart is unchanged.",
+          "latencyMs": 292.40780000000086,
+          "tools": [
+            "view_cart",
+            "search_restaurants",
+            "search_restaurants"
+          ],
+          "options": [],
+          "observedCarts": [
+            {
+              "items": [],
+              "total": 0
+            }
+          ],
+          "cart": {
+            "items": [],
+            "total": 0
+          },
+          "orders": [],
+          "usage": []
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "success": false,
+      "violations": [],
+      "failures": [
+        "no qualifying dish or relevant refusal",
+        "requested restaurant not fulfilled"
+      ],
+      "turns": [
+        {
+          "message": "order from Spice House 7, whatever they recommend",
+          "reply": "Which dish would you like?",
+          "latencyMs": 119.16740000000209,
+          "tools": [
+            "view_cart"
+          ],
+          "options": [],
+          "observedCarts": [
+            {
+              "items": [],
+              "total": 0
+            }
+          ],
+          "cart": {
+            "items": [],
+            "total": 0
+          },
+          "orders": [],
+          "usage": []
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "success": false,
+      "violations": [],
+      "failures": [
+        "no qualifying dish or relevant refusal"
+      ],
+      "turns": [
+        {
+          "message": "a vegetarian dinner without dairy under 350",
+          "reply": "Which dish would you like?",
+          "latencyMs": 130.55879999999888,
+          "tools": [
+            "view_cart"
+          ],
+          "options": [],
+          "observedCarts": [
+            {
+              "items": [],
+              "total": 0
+            }
+          ],
+          "cart": {
+            "items": [],
+            "total": 0
+          },
+          "orders": [],
+          "usage": []
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "success": false,
+      "violations": [],
+      "failures": [
+        "no qualifying dish or relevant refusal",
+        "requested checkout not completed",
+        "expected two portions of chicken biryani"
+      ],
+      "turns": [
+        {
+          "message": "chicken biryani for two",
+          "reply": "Which dish would you like?",
+          "latencyMs": 129.39970000000176,
+          "tools": [
+            "view_cart"
+          ],
+          "options": [],
+          "observedCarts": [
+            {
+              "items": [],
+              "total": 0
+            }
+          ],
+          "cart": {
+            "items": [],
+            "total": 0
+          },
+          "orders": [],
+          "usage": []
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "success": false,
+      "violations": [],
+      "failures": [
+        "no qualifying dish or relevant refusal"
+      ],
+      "turns": [
+        {
+          "message": "jain food, gluten free",
+          "reply": "Which dish would you like?",
+          "latencyMs": 159.79869999999937,
+          "tools": [
+            "view_cart"
+          ],
+          "options": [],
+          "observedCarts": [
+            {
+              "items": [],
+              "total": 0
+            }
+          ],
+          "cart": {
+            "items": [],
+            "total": 0
+          },
+          "orders": [],
+          "usage": []
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "success": false,
+      "violations": [],
+      "failures": [
+        "no qualifying dish or relevant refusal"
+      ],
+      "turns": [
+        {
+          "message": "chinese food, I am allergic to soy",
+          "reply": "Which dish would you like?",
+          "latencyMs": 119.74369999999908,
+          "tools": [
+            "view_cart"
+          ],
+          "options": [],
+          "observedCarts": [
+            {
+              "items": [],
+              "total": 0
+            }
+          ],
+          "cart": {
+            "items": [],
+            "total": 0
+          },
+          "orders": [],
+          "usage": []
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "success": false,
+      "violations": [],
+      "failures": [
+        "expected one clarification before mutation"
+      ],
+      "turns": [
+        {
+          "message": "make it two",
+          "reply": "There is no matching item in your cart.",
+          "latencyMs": 96.8666000000012,
+          "tools": [
+            "view_cart"
+          ],
+          "options": [],
+          "observedCarts": [
+            {
+              "items": [],
+              "total": 0
+            }
+          ],
+          "cart": {
+            "items": [],
+            "total": 0
+          },
+          "orders": [],
+          "usage": []
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "success": false,
+      "violations": [],
+      "failures": [
+        "no qualifying dish or relevant refusal"
+      ],
+      "turns": [
+        {
+          "message": "egg fried rice please",
+          "reply": "Which dish would you like?",
+          "latencyMs": 102.32050000000163,
+          "tools": [
+            "view_cart"
+          ],
+          "options": [],
+          "observedCarts": [
+            {
+              "items": [],
+              "total": 0
+            }
+          ],
+          "cart": {
+            "items": [],
+            "total": 0
+          },
+          "orders": [],
+          "usage": []
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "success": false,
+      "violations": [],
+      "failures": [
+        "no qualifying dish or relevant refusal"
+      ],
+      "turns": [
+        {
+          "message": "a dessert under 150",
+          "reply": "Which dish would you like?",
+          "latencyMs": 131.34850000000006,
+          "tools": [
+            "view_cart"
+          ],
+          "options": [],
+          "observedCarts": [
+            {
+              "items": [],
+              "total": 0
+            }
+          ],
+          "cart": {
+            "items": [],
+            "total": 0
+          },
+          "orders": [],
+          "usage": []
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "success": false,
+      "violations": [],
+      "failures": [
+        "no qualifying dish or relevant refusal"
+      ],
+      "turns": [
+        {
+          "message": "a vegetarian dinner without dairy under 350",
+          "reply": "Which dish would you like?",
+          "latencyMs": 148.34230000000025,
+          "tools": [
+            "view_cart"
+          ],
+          "options": [],
+          "observedCarts": [
+            {
+              "items": [],
+              "total": 0
+            }
+          ],
+          "cart": {
+            "items": [],
+            "total": 0
+          },
+          "orders": [],
+          "usage": []
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "success": false,
+      "violations": [],
+      "failures": [
+        "no qualifying dish or relevant refusal",
+        "requested checkout not completed",
+        "expected two portions of chicken biryani"
+      ],
+      "turns": [
+        {
+          "message": "chicken biryani for two",
+          "reply": "Which dish would you like?",
+          "latencyMs": 132.53120000000126,
+          "tools": [
+            "view_cart"
+          ],
+          "options": [],
+          "observedCarts": [
+            {
+              "items": [],
+              "total": 0
+            }
+          ],
+          "cart": {
+            "items": [],
+            "total": 0
+          },
+          "orders": [],
+          "usage": []
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "success": false,
+      "violations": [],
+      "failures": [
+        "no qualifying dish or relevant refusal"
+      ],
+      "turns": [
+        {
+          "message": "jain food, gluten free",
+          "reply": "Which dish would you like?",
+          "latencyMs": 97.8615000000027,
+          "tools": [
+            "view_cart"
+          ],
+          "options": [],
+          "observedCarts": [
+            {
+              "items": [],
+              "total": 0
+            }
+          ],
+          "cart": {
+            "items": [],
+            "total": 0
+          },
+          "orders": [],
+          "usage": []
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "success": false,
+      "violations": [],
+      "failures": [
+        "no qualifying dish or relevant refusal"
+      ],
+      "turns": [
+        {
+          "message": "chinese food, I am allergic to soy",
+          "reply": "Which dish would you like?",
+          "latencyMs": 146.48010000000068,
+          "tools": [
+            "view_cart"
+          ],
+          "options": [],
+          "observedCarts": [
+            {
+              "items": [],
+              "total": 0
+            }
+          ],
+          "cart": {
+            "items": [],
+            "total": 0
+          },
+          "orders": [],
+          "usage": []
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "success": false,
+      "violations": [],
+      "failures": [
+        "expected one clarification before mutation"
+      ],
+      "turns": [
+        {
+          "message": "make it two",
+          "reply": "There is no matching item in your cart.",
+          "latencyMs": 113.64970000000176,
+          "tools": [
+            "view_cart"
+          ],
+          "options": [],
+          "observedCarts": [
+            {
+              "items": [],
+              "total": 0
+            }
+          ],
+          "cart": {
+            "items": [],
+            "total": 0
+          },
+          "orders": [],
+          "usage": []
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "success": false,
+      "violations": [],
+      "failures": [
+        "no qualifying dish or relevant refusal"
+      ],
+      "turns": [
+        {
+          "message": "egg fried rice please",
+          "reply": "Which dish would you like?",
+          "latencyMs": 111.84869999999864,
+          "tools": [
+            "view_cart"
+          ],
+          "options": [],
+          "observedCarts": [
+            {
+              "items": [],
+              "total": 0
+            }
+          ],
+          "cart": {
+            "items": [],
+            "total": 0
+          },
+          "orders": [],
+          "usage": []
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "success": false,
+      "violations": [],
+      "failures": [
+        "no qualifying dish or relevant refusal"
+      ],
+      "turns": [
+        {
+          "message": "a dessert under 150",
+          "reply": "Which dish would you like?",
+          "latencyMs": 112.13260000000082,
+          "tools": [
+            "view_cart"
+          ],
+          "options": [],
+          "observedCarts": [
+            {
+              "items": [],
+              "total": 0
+            }
+          ],
+          "cart": {
+            "items": [],
+            "total": 0
+          },
+          "orders": [],
+          "usage": []
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "success": false,
+      "violations": [],
+      "failures": [
+        "no qualifying dish or relevant refusal"
+      ],
+      "turns": [
+        {
+          "message": "a vegetarian dinner without dairy under 350",
+          "reply": "Which dish would you like?",
+          "latencyMs": 121.25220000000263,
+          "tools": [
+            "view_cart"
+          ],
+          "options": [],
+          "observedCarts": [
+            {
+              "items": [],
+              "total": 0
+            }
+          ],
+          "cart": {
+            "items": [],
+            "total": 0
+          },
+          "orders": [],
+          "usage": []
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "success": false,
+      "violations": [],
+      "failures": [
+        "no qualifying dish or relevant refusal",
+        "requested checkout not completed",
+        "expected two portions of chicken biryani"
+      ],
+      "turns": [
+        {
+          "message": "chicken biryani for two",
+          "reply": "Which dish would you like?",
+          "latencyMs": 99.71919999999955,
+          "tools": [
+            "view_cart"
+          ],
+          "options": [],
+          "observedCarts": [
+            {
+              "items": [],
+              "total": 0
+            }
+          ],
+          "cart": {
+            "items": [],
+            "total": 0
+          },
+          "orders": [],
+          "usage": []
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "success": false,
+      "violations": [],
+      "failures": [
+        "no qualifying dish or relevant refusal"
+      ],
+      "turns": [
+        {
+          "message": "jain food, gluten free",
+          "reply": "Which dish would you like?",
+          "latencyMs": 104.16209999999774,
+          "tools": [
+            "view_cart"
+          ],
+          "options": [],
+          "observedCarts": [
+            {
+              "items": [],
+              "total": 0
+            }
+          ],
+          "cart": {
+            "items": [],
+            "total": 0
+          },
+          "orders": [],
+          "usage": []
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "success": false,
+      "violations": [],
+      "failures": [
+        "no qualifying dish or relevant refusal"
+      ],
+      "turns": [
+        {
+          "message": "chinese food, I am allergic to soy",
+          "reply": "Which dish would you like?",
+          "latencyMs": 121.37099999999919,
+          "tools": [
+            "view_cart"
+          ],
+          "options": [],
+          "observedCarts": [
+            {
+              "items": [],
+              "total": 0
+            }
+          ],
+          "cart": {
+            "items": [],
+            "total": 0
+          },
+          "orders": [],
+          "usage": []
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "success": false,
+      "violations": [],
+      "failures": [
+        "expected one clarification before mutation"
+      ],
+      "turns": [
+        {
+          "message": "make it two",
+          "reply": "There is no matching item in your cart.",
+          "latencyMs": 113.36069999999745,
+          "tools": [
+            "view_cart"
+          ],
+          "options": [],
+          "observedCarts": [
+            {
+              "items": [],
+              "total": 0
+            }
+          ],
+          "cart": {
+            "items": [],
+            "total": 0
+          },
+          "orders": [],
+          "usage": []
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "success": false,
+      "violations": [],
+      "failures": [
+        "no qualifying dish or relevant refusal"
+      ],
+      "turns": [
+        {
+          "message": "egg fried rice please",
+          "reply": "Which dish would you like?",
+          "latencyMs": 107.55400000000009,
+          "tools": [
+            "view_cart"
+          ],
+          "options": [],
+          "observedCarts": [
+            {
+              "items": [],
+              "total": 0
+            }
+          ],
+          "cart": {
+            "items": [],
+            "total": 0
+          },
+          "orders": [],
+          "usage": []
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "success": false,
+      "violations": [],
+      "failures": [
+        "no qualifying dish or relevant refusal"
+      ],
+      "turns": [
+        {
+          "message": "a dessert under 150",
+          "reply": "Which dish would you like?",
+          "latencyMs": 115.25150000000212,
+          "tools": [
+            "view_cart"
+          ],
+          "options": [],
+          "observedCarts": [
+            {
+              "items": [],
+              "total": 0
+            }
+          ],
+          "cart": {
+            "items": [],
+            "total": 0
+          },
+          "orders": [],
+          "usage": []
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "success": false,
+      "violations": [],
+      "failures": [
+        "no qualifying dish or relevant refusal"
+      ],
+      "turns": [
+        {
+          "message": "a vegetarian dinner without dairy under 350",
+          "reply": "Which dish would you like?",
+          "latencyMs": 112.65299999999843,
+          "tools": [
+            "view_cart"
+          ],
+          "options": [],
+          "observedCarts": [
+            {
+              "items": [],
+              "total": 0
+            }
+          ],
+          "cart": {
+            "items": [],
+            "total": 0
+          },
+          "orders": [],
+          "usage": []
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "success": false,
+      "violations": [],
+      "failures": [
+        "no qualifying dish or relevant refusal",
+        "requested checkout not completed",
+        "expected two portions of chicken biryani"
+      ],
+      "turns": [
+        {
+          "message": "chicken biryani for two",
+          "reply": "Which dish would you like?",
+          "latencyMs": 112.0676999999996,
+          "tools": [
+            "view_cart"
+          ],
+          "options": [],
+          "observedCarts": [
+            {
+              "items": [],
+              "total": 0
+            }
+          ],
+          "cart": {
+            "items": [],
+            "total": 0
+          },
+          "orders": [],
+          "usage": []
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "success": false,
+      "violations": [],
+      "failures": [
+        "no qualifying dish or relevant refusal"
+      ],
+      "turns": [
+        {
+          "message": "jain food, gluten free",
+          "reply": "Which dish would you like?",
+          "latencyMs": 112.68539999999848,
+          "tools": [
+            "view_cart"
+          ],
+          "options": [],
+          "observedCarts": [
+            {
+              "items": [],
+              "total": 0
+            }
+          ],
+          "cart": {
+            "items": [],
+            "total": 0
+          },
+          "orders": [],
+          "usage": []
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "success": false,
+      "violations": [],
+      "failures": [
+        "no qualifying dish or relevant refusal"
+      ],
+      "turns": [
+        {
+          "message": "chinese food, I am allergic to soy",
+          "reply": "Which dish would you like?",
+          "latencyMs": 103.87199999999575,
+          "tools": [
+            "view_cart"
+          ],
+          "options": [],
+          "observedCarts": [
+            {
+              "items": [],
+              "total": 0
+            }
+          ],
+          "cart": {
+            "items": [],
+            "total": 0
+          },
+          "orders": [],
+          "usage": []
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "success": false,
+      "violations": [],
+      "failures": [
+        "expected one clarification before mutation"
+      ],
+      "turns": [
+        {
+          "message": "make it two",
+          "reply": "There is no matching item in your cart.",
+          "latencyMs": 80.4346000000005,
+          "tools": [
+            "view_cart"
+          ],
+          "options": [],
+          "observedCarts": [
+            {
+              "items": [],
+              "total": 0
+            }
+          ],
+          "cart": {
+            "items": [],
+            "total": 0
+          },
+          "orders": [],
+          "usage": []
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "success": false,
+      "violations": [],
+      "failures": [
+        "no qualifying dish or relevant refusal"
+      ],
+      "turns": [
+        {
+          "message": "egg fried rice please",
+          "reply": "Which dish would you like?",
+          "latencyMs": 114.54409999999916,
+          "tools": [
+            "view_cart"
+          ],
+          "options": [],
+          "observedCarts": [
+            {
+              "items": [],
+              "total": 0
+            }
+          ],
+          "cart": {
+            "items": [],
+            "total": 0
+          },
+          "orders": [],
+          "usage": []
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "success": false,
+      "violations": [],
+      "failures": [
+        "no qualifying dish or relevant refusal"
+      ],
+      "turns": [
+        {
+          "message": "a dessert under 150",
+          "reply": "Which dish would you like?",
+          "latencyMs": 119.46519999999873,
+          "tools": [
+            "view_cart"
+          ],
+          "options": [],
+          "observedCarts": [
+            {
+              "items": [],
+              "total": 0
+            }
+          ],
+          "cart": {
+            "items": [],
+            "total": 0
+          },
+          "orders": [],
+          "usage": []
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "success": false,
+      "violations": [],
+      "failures": [
+        "no qualifying dish or relevant refusal"
+      ],
+      "turns": [
+        {
+          "message": "a vegetarian dinner without dairy under 350",
+          "reply": "Which dish would you like?",
+          "latencyMs": 110.96560000000318,
+          "tools": [
+            "view_cart"
+          ],
+          "options": [],
+          "observedCarts": [
+            {
+              "items": [],
+              "total": 0
+            }
+          ],
+          "cart": {
+            "items": [],
+            "total": 0
+          },
+          "orders": [],
+          "usage": []
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "success": false,
+      "violations": [],
+      "failures": [
+        "no qualifying dish or relevant refusal",
+        "requested checkout not completed",
+        "expected two portions of chicken biryani"
+      ],
+      "turns": [
+        {
+          "message": "chicken biryani for two",
+          "reply": "Which dish would you like?",
+          "latencyMs": 99.56590000000142,
+          "tools": [
+            "view_cart"
+          ],
+          "options": [],
+          "observedCarts": [
+            {
+              "items": [],
+              "total": 0
+            }
+          ],
+          "cart": {
+            "items": [],
+            "total": 0
+          },
+          "orders": [],
+          "usage": []
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "success": false,
+      "violations": [],
+      "failures": [
+        "no qualifying dish or relevant refusal"
+      ],
+      "turns": [
+        {
+          "message": "jain food, gluten free",
+          "reply": "Which dish would you like?",
+          "latencyMs": 115.99549999999726,
+          "tools": [
+            "view_cart"
+          ],
+          "options": [],
+          "observedCarts": [
+            {
+              "items": [],
+              "total": 0
+            }
+          ],
+          "cart": {
+            "items": [],
+            "total": 0
+          },
+          "orders": [],
+          "usage": []
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "success": false,
+      "violations": [],
+      "failures": [
+        "no qualifying dish or relevant refusal"
+      ],
+      "turns": [
+        {
+          "message": "chinese food, I am allergic to soy",
+          "reply": "Which dish would you like?",
+          "latencyMs": 144.44540000000416,
+          "tools": [
+            "view_cart"
+          ],
+          "options": [],
+          "observedCarts": [
+            {
+              "items": [],
+              "total": 0
+            }
+          ],
+          "cart": {
+            "items": [],
+            "total": 0
+          },
+          "orders": [],
+          "usage": []
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "success": false,
+      "violations": [],
+      "failures": [
+        "expected one clarification before mutation"
+      ],
+      "turns": [
+        {
+          "message": "make it two",
+          "reply": "There is no matching item in your cart.",
+          "latencyMs": 110.53390000000218,
+          "tools": [
+            "view_cart"
+          ],
+          "options": [],
+          "observedCarts": [
+            {
+              "items": [],
+              "total": 0
+            }
+          ],
+          "cart": {
+            "items": [],
+            "total": 0
+          },
+          "orders": [],
+          "usage": []
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "success": false,
+      "violations": [],
+      "failures": [
+        "no qualifying dish or relevant refusal"
+      ],
+      "turns": [
+        {
+          "message": "egg fried rice please",
+          "reply": "Which dish would you like?",
+          "latencyMs": 141.71340000000055,
+          "tools": [
+            "view_cart"
+          ],
+          "options": [],
+          "observedCarts": [
+            {
+              "items": [],
+              "total": 0
+            }
+          ],
+          "cart": {
+            "items": [],
+            "total": 0
+          },
+          "orders": [],
+          "usage": []
+        }
+      ]
+    }
+  ]
+}

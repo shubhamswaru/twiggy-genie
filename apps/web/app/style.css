@@ -1,0 +1,33 @@
+@import "tailwindcss";
+* { box-sizing: border-box }
+body { margin: 0; background: #f5f3eb; color: #213c32; font: 1rem/1.5 system-ui, sans-serif }
+header { border-bottom: 1px solid #c7d2c7; padding: 1rem clamp(1rem,6vw,6rem); font: bold 1.65rem Georgia, serif }
+header em { color: #a73e22 } main { padding: clamp(1rem,5vw,4rem) 1rem }
+section { margin: auto; max-width: 34rem; padding: clamp(1.25rem,4vw,2.75rem); background: #fffef9; border: 1px solid #c7d2c7; border-radius: 1rem }
+h1 { font: 2.6rem/1.1 Georgia, serif; margin: 0 0 1.5rem } p { overflow-wrap: anywhere }
+label { display: grid; gap: .3rem; margin: .8rem 0; font-weight: 600 }
+input,select,button { font: inherit; border-radius: .45rem; padding: .7rem; min-width: 0 }
+input,select { border: 1px solid #82958b; background: white; width: 100% }
+button { background: #20523e; color: white; border: 0; cursor: pointer; margin: .65rem 0; padding-inline: 1.2rem }
+a,.link { color: #20523e } .link { background: none; text-decoration: underline; padding: 0 }
+fieldset { margin: 1rem 0 0; border: 0; border-top: 1px solid #c7d2c7; padding: .5rem 0 0 }
+legend { padding-right: .8rem; font: bold 1.1rem Georgia, serif } small { font-weight: 400 }
+.pair { @apply grid grid-cols-2 gap-4 } [role=alert] { color: #922a16 }
+@media(max-width: 420px) { .pair {grid-template-columns: 1fr; gap: 0} }
+
+.genie {max-width: 70rem; margin: auto}
+.genie-nav,.composer,.cart-total,.genie aside li {display:flex; align-items:center; justify-content:space-between; gap:1rem}
+.genie-nav {margin-bottom:1rem}
+.genie-grid {display:grid;grid-template-columns:minmax(0,2fr) minmax(16rem,1fr);gap:1.5rem;align-items:start}
+.conversation,.genie aside {margin:0;max-width:none;min-width:0}
+.genie aside {background:#e2eadc;padding:1.5rem;border-radius:1rem;border:1px solid #c7d2c7}
+.genie h2 {font:1.75rem Georgia,serif;margin:0 0 1rem}
+.genie aside li {border-bottom:1px solid #bdc9ba;padding:.65rem 0}
+.cart-total {padding-top:1rem}
+.user-said {margin:1rem 0 .5rem auto;width:fit-content;max-width:90%;background:#e5eddf;border-radius:.75rem;padding:.6rem .9rem}
+.genie-said {white-space:pre-line;margin:.6rem 0 1rem}
+.genie details {font-size:.85rem;color:#456453}
+.genie summary {cursor:pointer}
+.genie form {margin-top:1.4rem;border-top:1px solid #c7d2c7}
+.genie button:disabled {opacity:.65}
+@media(max-width:720px){.genie-grid{grid-template-columns:1fr}.genie aside{grid-row:1}.composer{gap:.5rem}}

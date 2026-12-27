@@ -1,0 +1,119 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum Diet {
+  veg
+  jain
+  eggetarian
+  nonveg
+}
+
+model User {
+  id           String @id @default(uuid()) @db.Uuid
+  email        String? @unique
+  passwordHash String?
+  address      String?
+  city         String
+  diet         Diet
+  allergens    String[]
+  budget       Decimal @db.Decimal(12,2)
+  lat          Float?
+  lng          Float?
+  sessions     Session[]
+  cart         Cart?
+  orders       Order[]
+}
+
+model Session {
+  digest    String @id
+  userId    String @db.Uuid
+  user      User @relation(fields: [userId], references: [id], onDelete: Cascade)
+  expiresAt DateTime
+  @@index([userId])
+}
+
+model Cart {
+  maxTotal Decimal? @db.Decimal(12,2)
+  avoidAllergens String[] @default([])
+  requestDiet Diet?
+  highValueReviewed Boolean @default(false)
+  confirmationId String? @db.Uuid
+  confirmationExpiresAt DateTime?
+  confirmedItems String?
+  items  CartItem[]
+  id     String @id @default(uuid()) @db.Uuid
+  userId String @unique @db.Uuid
+  user   User @relation(fields: [userId], references: [id], onDelete: Cascade)
+}
+
+model Order {
+  status     OrderStatus @default(PLACED)
+  createdAt  DateTime @default(now())
+  nextStepAt DateTime?
+  items      Json @default("[]")
+  total      Int @default(0)
+  @@index([nextStepAt])
+  id     String @id @default(uuid()) @db.Uuid
+  userId String @db.Uuid
+  user   User @relation(fields: [userId], references: [id])
+  @@index([userId])
+}
+
+
+enum OrderStatus {
+  PLACED
+  ACCEPTED
+  PREPARING
+  OUT_FOR_DELIVERY
+  DELIVERED
+  CANCELLED
+}
+
+model Restaurant {
+  id String @id
+  name String
+  city String
+  cuisine String
+  description String
+  lat Float
+  lng Float
+  rating Float
+  open_hours String
+  is_open Boolean
+  price_band Int
+  dishes Dish[]
+  @@index([city, cuisine])
+}
+
+model Dish {
+  id String @id
+  restaurant_id String
+  restaurant Restaurant @relation(fields: [restaurant_id], references: [id])
+  name String
+  veg_type String
+  jain_friendly Boolean
+  spice_level Int
+  allergens String[]
+  price Int
+  prep_minutes Int
+  rating Float
+  cartItems CartItem[]
+  @@index([restaurant_id, price])
+}
+
+model CartItem {
+  cartId String @db.Uuid
+  dishId String
+  quantity Int
+  cart Cart @relation(fields: [cartId], references: [id], onDelete: Cascade)
+  dish Dish @relation(fields: [dishId], references: [id])
+  @@id([cartId, dishId])
+}
+
+
