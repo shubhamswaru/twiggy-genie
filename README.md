@@ -1,5 +1,7 @@
 # Twiggy Genie · Commerce and MCP
 
+[Open the Vercel deployment](https://twiggy-genie-mu-rosy.vercel.app)
+
 Account and profile management for Twiggy. The Next.js web app talks to a NestJS API. Prisma persists users, sessions, and ownership records in PostgreSQL. The API also serves the seeded restaurant catalogue, manages carts and orders, and runs the M2 order simulator.
 
 ## Run locally
@@ -169,3 +171,4 @@ Two dataset details affect interpretation. Intent 5 specifies a ₹400 profile b
 Use the repository root as the Vercel project root, with the Next.js preset. The committed build command prepares the shared Next.js sources and compiles the NestJS and MCP handlers. The public site serves the chat at `/genie`, the commerce routes at `/api`, and the Streamable HTTP endpoint at `/mcp`.
 
 Connect a dedicated PostgreSQL database and set `DATABASE_URL` for production. Apply `pnpm migrate` and `pnpm seed` to that database. Set a server-side Gemini key for free-form ordering. Without a key, try the documented local command vocabulary. Server-to-server calls use the production project domain automatically; override `API_ORIGIN` and `MCP_URL` when using separate services.
+

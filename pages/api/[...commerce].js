@@ -6,5 +6,14 @@ export default async function commerce(req,res){
     await app.init();
     return app.getHttpAdapter().getInstance();
   }).catch(error=>{application=undefined;throw error;});
-  (await application)(req,res);
+  // Next adds catch-all path parameters to req.query. Let Express parse the URL
+  // so the commerce API receives only the caller's actual filter parameters.
+  delete req.query;
+  const handler=await application;
+  await new Promise(resolve=>{
+    res.once('finish',resolve);
+    res.once('close',resolve);
+    handler(req,res);
+  });
 }
+
